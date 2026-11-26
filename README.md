@@ -6,7 +6,6 @@ It's an app, not a mod. It only reads the stats file StatsPerWorld keeps in your
 
 ## Splits
 
-- **Nether:** you first go into the Nether
 - **Fortress:** you first mine nether brick, nether brick fence or stairs, or nether wart
 - **Pit start:** you place a pressure plate, then die, outside the Nether
 - **End:** you first go into the End

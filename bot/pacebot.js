@@ -21,7 +21,8 @@ const WEBHOOK = process.env.PACE_WEBHOOK || '';
 const BOT = !!(APP_ID && PUBLIC_KEY && BOT_TOKEN && GUILD && CHANNEL);
 const NAME = 'PaceTracker1.0';
 
-const SPLITS = ['nether', 'fortress', 'pit', 'end', 'finish'];
+// the splits that get posted ('nether' still comes from the tracker but isn't posted)
+const SPLITS = ['fortress', 'pit', 'end', 'finish'];
 const NAMES = { nether: 'Nether', fortress: 'Fortress', pit: 'Pit start', end: 'End', finish: 'Finish' };
 const ROLE_NAMES = { nether: 'Enter Nether', fortress: 'Fortress', pit: 'Pit Start', end: 'Enter End', finish: 'Finish' };
 // the paces players can pick, in minutes (only for these splits; the others post without pings).
